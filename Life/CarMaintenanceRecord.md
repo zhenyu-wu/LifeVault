@@ -30,6 +30,12 @@
 - 06/2026: AC replacement at Princeton Auto Repair
 	-  AC Compressor + Condensor + Recharge + labor: $1,800
 	-  Inspection + Recharge: $314.54
+- 11/2026: @ Team Toyota: $336 
+	- Oil change @ 119,382. ($70)
+	- Battery replacement: OEM TrueStart 7-year warranty ($262) 
+	- Suggested 
+		-  Brake fluid flush 
+		- Coolant flush 
 
 ## Honda Accord
 
