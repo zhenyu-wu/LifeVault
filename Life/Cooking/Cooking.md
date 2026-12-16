@@ -27,3 +27,7 @@ Lobster
 - Duck breast (from Aldi)
 
 [Costco Pork Lion Chop](https://www.youtube.com/watch?v=px5etlfvfj4)
+
+[梅菜烧肉](https://youtu.be/IkjDYv5klfw?si=eijRWvxIkivqFO-P)
+[宫保鸡丁](https://bbs.wenxuecity.com/cooking/1786940.html)
+[葱爆牛肉](https://youtu.be/DFnwuB92lpI?si=WFnWYpRY09FiDYU8)

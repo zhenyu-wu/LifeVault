@@ -49,4 +49,6 @@
 - 08/2025: oil change @82.8K (dealer, $69)
 - 02/2026: oil change @ 88.5K (Mavis), synthetic oil ($85)
 - 03/2026: 4 new tires @88.5K (Costco / $840) 
+- 12/10/2026: rear window replacement (ABS AutoGlass / $407)
+
 
